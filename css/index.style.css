@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#usuario-senha{
+    border: 2px solid black;
+    padding: 50px;
+    width: 500px;
+    height: 500px;
+}
+
+#usuario-senha input {
+    text-align: center;
+    width: 200px;
+    border: 2px solid black;
+    border-radius: 5px;
+    
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    width: 100px;
+    font-weight: bold;
+}
+
+.campo input {
+    flex: 1;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#icon-login {
+    margin-left: 125px;
+    margin-bottom: 50px;
+}
+  
